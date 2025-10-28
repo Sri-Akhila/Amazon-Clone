@@ -1,0 +1,87 @@
+index.html
+---------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-logo border">
+            <div class="logo"></div>
+        </div>
+        <div class="nav-address border">
+            <p class="deliver">Deliver to</p>
+            <div class="icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p class="place">India</p>
+            </div>
+        </div>
+        <div class="nav-search">
+            							
+    color: white;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height:50px;
+    width:100px;
+}
+.logo{
+    height: 50px;
+    width:100%;
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.deliver{
+    color:#CCCCCC;
+    font-size:0.85rem; 
+    margin-left: 20px;
+}
+.place{
+ font-size: 1rem;
+}
+.icon{
+    display: flex;
+    align-items: center;
+}
+/* box-3 */
+ .nav-search{
+    display:flex;
+    height: 40px;
+    width:620px;
+    background-color: pink;
+    border-radius:4px;
+    justify-content: space-between;
+}
+.search-option{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+    width:50px;
+    background-color: #f3f3f3;
+    text-align: center;
+}
+.search-input{
+    width:100%;
+    font-size:1rem;
+}
+.search-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:45px;
+    font-size: 1.2rem;
+    background-color: #E9B63B;
+}
